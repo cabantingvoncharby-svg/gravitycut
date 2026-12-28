@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "gravitycut": {
+      "command": "node",
+      "args": [
+        "./apps/mcp/dist/index.js"
+      ]
+    }
+  }
+}
